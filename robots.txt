@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studysphereuk.github.io/psychology-revision/sitemap.xml
